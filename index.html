@@ -1,0 +1,51 @@
+<html>
+
+<head>
+    <meta charset="utf-8">
+    </meta>
+
+    <script src="./script/script.js">
+    </script>
+
+    <link rel="stylesheet" href="./style/style.css">
+
+</head>
+
+<body>
+    <h4> "CALCULADORA MAGLYN" </h4>
+    <input id="display" class="input-text" type="text" name="maglyn" />
+    <div class="line-number">
+        <button onclick="appendToDisplay('7')" class="button-number">7</button>
+        <button onclick="appendToDisplay('8')" class="button-number">8</button>
+        <button onclick="appendToDisplay('9')" class="button-number">9</button>
+
+        <button onclick="setOperacion('/')" class="button-operation">/</button>
+    </div>
+    <div class="line-number">
+        <button onclick="appendToDisplay('4')" class="button-number">4</button>
+        <button onclick="appendToDisplay('5')" class="button-number">5</button>
+        <button onclick="appendToDisplay('6')" class="button-number">6</button>
+        <button onclick="setOperacion('x')" class="button-operation">x</button>
+    </div>
+    <div class="line-number">
+        <button onclick="appendToDisplay('1')" class="button-number">1</button>
+        <button onclick="appendToDisplay('2')" class="button-number">2</button>
+        <button onclick="appendToDisplay('3')" class="button-number">3</button>
+        <button onclick="setOperacion('-')" class="button-operation">-</button>
+    </div>
+    <div class="line-number">
+        <button onclick="appendToDisplay('0')" class="button-number">0</button>
+        <button onclick="appendToDisplay('.')" class="button-number">.</button>
+        <button onclick="setResultado()" class="button-number">=</button>
+        <button onclick="setOperacion('+')" class="button-operation">+</button>
+    </div>
+    <div class="line-number">
+        <button onclick="deleteLast()"
+        class="button-big">DELETE</button>
+    </div>
+    <div class="line-number-right">
+        <button class="button-big">MODE | OFF</button>
+    </div>
+</body>
+
+</html>

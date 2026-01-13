@@ -1,0 +1,44 @@
+.button-number{
+ background-color: aqua;  
+ padding: 10px; 
+ padding-horizontal: 20px;
+ margin-right: 10px;
+ min-width: 40px;
+ border-radius: 50px;
+ border-color: brown;
+}
+
+.button-operation{
+ background-color: blue;  
+ padding: 10px ; 
+ margin-left: 20px;
+ color: #fff;
+ min-width: 40px;
+ border-radius: 10px;
+ border-color: saddlebrown; 
+}
+
+.line-number {
+margin: 15px;    
+
+}
+.line-number-right {
+margin: 15px;   
+display: flex; 
+justify-content: flex-end;
+/*border: 1px red solid;*/
+max-width: 225px;
+}
+.button-big{
+ background-color: brown;
+ color: white;
+ padding: 10px;
+ border-radius: 10px;
+ border:none;
+}
+
+.input-text{
+ min-width: 225px; 
+ margin-left: 12px;  
+ border-radius: 10px;
+}
